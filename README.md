@@ -6,7 +6,7 @@ A full-stack Flask-based herbal skincare e-commerce web application that helps u
 
 ## 🌐 Live Demo
 
-🔗 https://herbalglow.onrender.com/home
+🔗 https://herbalglow.onrender.com/
 
 ## 📌 Overview
 
@@ -159,9 +159,14 @@ http://127.0.0.1:5000
 
 ---
 
-# 📸 Screenshots
+## 🎥 Project Demonstration
 
-Project screenshots will be added soon.
+## 🎥 Project Demonstration
+
+🔗 [Watch HerbalGlow Demo](https://drive.google.com/file/d/1AXNOCRDJMTcq6FbBRfEqKuYtmmL65jMy/view?usp=sharing)
+
+
+
 
 ---
 
