@@ -4,6 +4,10 @@ A full-stack Flask-based herbal skincare e-commerce web application that helps u
 
 ---
 
+## 🌐 Live Demo
+
+🔗 https://herbalglow.onrender.com/home
+
 ## 📌 Overview
 
 HerbalGlow is a web-based herbal skincare platform developed using Flask. The application allows users to explore handmade herbal products, identify their skin type through an interactive quiz, manage a shopping cart, make secure online payments, and track their orders. The project focuses on providing a simple, user-friendly, and secure online shopping experience.
